@@ -1,42 +1,59 @@
-# rally
+# Retro Rally – Client-Server Racing Game
 
-This project was created using the [Ktor Project Generator](https://start.ktor.io).
+Backend server (Ktor) for a rally racing game developed as part of Major Project II.
 
-Here are some useful links to get you started:
+## Overview
+Retro Rally is a client-server game demonstrating scalable architecture using:
+- Unity (client)
+- Ktor (backend)
+- MongoDB (database)
+- JWT-based authentication
 
-- [Ktor Documentation](https://ktor.io/docs/home.html)
-- [Ktor GitHub page](https://github.com/ktorio/ktor)
-- The [Ktor Slack chat](https://app.slack.com/client/T09229ZC6/C0A974TJ9). You'll need to [request an invite](https://surveys.jetbrains.com/s3/kotlin-slack-sign-up) to join.
+## Resources
+
+🎮 **Unity Game (Client Source)**  
+Due to size constraints, the Unity project is hosted externally:  
+👉 https://sourceforge.net/projects/retrorally/files/
+
+📄 **Project Documentation (Thesis Report)**  
+👉 [View Full Project Report](./thesis.pdf)
+
+The report includes:
+- System architecture (Unity + Ktor)
+- REST API design
+- Authentication (JWT)
+- Database schema (MongoDB)
+- Gameplay and UI screenshots
+- Performance benchmarks
+
+---
 
 ## Features
 
-Here's a list of features included in this project:
+- REST API for authentication and user management  
+- JWT-based secure session handling  
+- Real-time leaderboard system  
+- MongoDB-based persistent storage  
+- Modular client-server architecture  
 
-| Name                                                                   | Description                                                                        |
-| ------------------------------------------------------------------------|------------------------------------------------------------------------------------ |
-| [Content Negotiation](https://start.ktor.io/p/content-negotiation)     | Provides automatic content conversion according to Content-Type and Accept headers |
-| [Routing](https://start.ktor.io/p/routing)                             | Provides a structured routing DSL                                                  |
-| [kotlinx.serialization](https://start.ktor.io/p/kotlinx-serialization) | Handles JSON serialization using kotlinx.serialization library                     |
-| [MongoDB](https://start.ktor.io/p/mongodb)                             | Adds MongoDB database to your application                                          |
+---
 
 ## Building & Running
 
-To build or run the project, use one of the following tasks:
+Make sure MongoDB is running, then use:
 
 | Task                          | Description                                                          |
-| -------------------------------|---------------------------------------------------------------------- |
-| `./gradlew test`              | Run the tests                                                        |
-| `./gradlew build`             | Build everything                                                     |
-| `buildFatJar`                 | Build an executable JAR of the server with all dependencies included |
-| `buildImage`                  | Build the docker image to use with the fat JAR                       |
-| `publishImageToLocalRegistry` | Publish the docker image locally                                     |
-| `run`                         | Run the server                                                       |
-| `runDocker`                   | Run using the local docker image                                     |
+|-------------------------------|----------------------------------------------------------------------                                                           |
+| `./gradlew build`             | Build locally                                         |
+| `./gradlew run`                         | Run server                                    
 
-If the server starts successfully, you'll see the following output:
+---
 
-```
-2024-12-04 14:32:45.584 [main] INFO  Application - Application started in 0.303 seconds.
-2024-12-04 14:32:45.682 [main] INFO  Application - Responding at http://0.0.0.0:8080
-```
+## Running the Game
+
+1. Download Unity project from SourceForge  
+2. Open in Unity Editor  
+3. Start backend server (`localhost:8080`)  
+4. Run the game  
+
 
